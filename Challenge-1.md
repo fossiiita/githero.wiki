@@ -12,3 +12,7 @@ Replace **Your Name** , **Posted on August 28, 2013 at 10:00 PM** with current t
 Make a single PR for the above changes.
 And make 3 commits in PR. Each commit after doing the following changes one after other.
 E.g. Replace **Post Title** and make one commit, then change **Your Name** and then commit and follow.
+
+### Hint
+
+Check #4
