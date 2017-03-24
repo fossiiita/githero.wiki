@@ -4,7 +4,8 @@ Append the following line of code after this line https://github.com/fossiiita/g
 
 http://pastebin.com/4P7Rde0V
 
-Replace **Post Title** in the code above with some random name **Your Name** , **Posted on August 28, 2013 at 10:00 PM** with current time. Self Explanatory it is.
+Replace **Post Title** in the code above with some random name.
+Replace **Your Name** , **Posted on August 28, 2013 at 10:00 PM** with current time. Self Explanatory it is.
 
 ### Instructions
 
