@@ -1,4 +1,4 @@
-Merge all commits in PR in Challenge 1 using git rebase.
+Merge all commits in your respective PR in Challenge 1 using git rebase.
 
 ### Hint 
 
