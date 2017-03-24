@@ -4,6 +4,8 @@
 
 * 40 points for removing conflicts if any in PR
 
+You need to solve atleast 2 issues from above
+
 **Web related**
 
 * 5 points for changing button colour of your respective post.
