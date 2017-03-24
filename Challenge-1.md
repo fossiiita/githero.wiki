@@ -15,4 +15,4 @@ E.g. Replace **Post Title** and make one commit, then change **Your Name** and t
 
 ### Hint
 
-Check #4
+Check https://github.com/fossiiita/githero/pull/4
