@@ -1,4 +1,4 @@
-1. Fork this repository
+**Step 1.** Fork this repository
 
 And rest itself is the challenge 
 
