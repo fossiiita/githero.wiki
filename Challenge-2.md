@@ -1,0 +1,1 @@
+Merge all commits in PR in Challenge 1 using git rebase.
