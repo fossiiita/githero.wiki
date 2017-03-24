@@ -7,6 +7,7 @@
 **Web related**
 
 * 10 points for changing button colour of your respective post.
+
 * 10 points for placing a picture of 900x300 in your respective post.
 
  Check Issues section for other challenges
